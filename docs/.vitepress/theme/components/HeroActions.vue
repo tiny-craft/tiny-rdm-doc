@@ -11,7 +11,7 @@ const {lang} = useData()
 const actionDescText = computed(() => {
     switch (lang.value) {
         case 'zh':
-            return '🔥由随风云提供云计算服务'
+            return '🔥 由随风云提供云计算服务'
         default:
             return '🔥 Cloud computing services provided by SuiFeng Cloud'
     }
