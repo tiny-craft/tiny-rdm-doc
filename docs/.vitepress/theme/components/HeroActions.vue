@@ -11,9 +11,9 @@ const {lang} = useData()
 const actionDescText = computed(() => {
     switch (lang.value) {
         case 'zh':
-            return '🔥由超大带宽的雨云提供CDN赞助'
+            return '🔥由随风云提供云计算服务'
         default:
-            return '🔥 CDN Sponsorship Provided by Yuyun'
+            return '🔥 Cloud computing services provided by SuiFeng Cloud'
     }
 })
 
@@ -253,7 +253,7 @@ const downloadMenu = computed(() => {
                 </a>
             </div>
         </div>
-        <a v-if="actionDescText" class="action-desc" href="https://www.rainyun.com/lykin_?s=web" target="_blank">
+        <a v-if="actionDescText" class="action-desc" href="https://www.suifengy.com/" target="_blank">
             {{ actionDescText }}
         </a>
     </div>
